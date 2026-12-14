@@ -8,7 +8,7 @@ Telegram-сервис для продавцов на Kufar.by: показыва�
 - **Канал с разборами рынка:** [@kufar_analytics](https://t.me/kufar_analytics)
 - **Демо отчёта без входа:** https://skap001.github.io/marketplace-analytics-demo/
 - **Журнал разработки, развилки и цифры:** [CASE.md](./CASE.md)
-- Контакт: [@qilby001](https://t.me/qilby001)
+- Контакт: [@SkapWorks](https://t.me/SkapWorks)
 
 ---
 
