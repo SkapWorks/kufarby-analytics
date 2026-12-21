@@ -8,6 +8,7 @@ Telegram-сервис для продавцов на Kufar.by: показыва�
 - **Канал с разборами рынка:** [@kufar_analytics](https://t.me/kufar_analytics)
 - **Демо отчёта без входа:** https://skapworks.github.io/kufarby-analytics-demo/
 - **Журнал разработки, развилки и цифры:** [CASE.md](./CASE.md)
+- **Как принимались решения (аудитория, каналы, конкуренты, оплата):** [ANALYST.md](./ANALYST.md)
 - Контакт: [@SkapWorks](https://t.me/SkapWorks)
 - **Срок · часы · бюджет:** 3 недели · ~300 ч · ~$50 (ИИ-модели, прокси, хостинг). Код пишут ИИ-исполнители: DeepSeek V4.1 Flash (ранняя версия), DeepSeek V4.1 Flash 1017, MiniMax M4; автор — рамка, архитектура и проверка.
 
