@@ -118,7 +118,7 @@
 
 Тот же контур под av.by запущен за 5 дней и ~70 часов (бюджет ~$30, DeepSeek V4.1 Flash 1214) — отдельный кейс: [avby-analytics](https://github.com/SkapWorks/avby-analytics). Архитектура повторилась, новое — API площадки, запчасти, разбор описаний ИИ и сегменты «дилер/частник». Дальше вопрос не в коде, а в том, где взять первых платящих: сервис умеет считать, но не умеет сам себя продавать.
 
-Бот: @kufar_analyzer_bot. Канал: @kufar_analytics. Демо отчёта: https://skapworks.github.io/marketplace-analytics-demo/. Контакт: @SkapWorks.
+Бот: @kufar_analyzer_bot. Канал: @kufar_analytics. Демо отчёта: https://skapworks.github.io/kufarby-analytics-demo/. Контакт: @SkapWorks.
 
 ---
 
